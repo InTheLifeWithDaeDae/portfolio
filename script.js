@@ -618,3 +618,26 @@
     closeMobile();
   });
 })();
+/* Keep Wix attribution in its own space at the end of the footer. */
+(() => {
+  const placeWixAttribution = () => {
+    const badge = document.getElementById("wixheadless-banner-container");
+    const footer = document.querySelector("footer.footer");
+    if (badge && footer && badge.parentElement !== footer) {
+      footer.appendChild(badge);
+    }
+  };
+  const startWixAttribution = () => {
+    if (!document.body) return;
+    placeWixAttribution();
+    new MutationObserver(placeWixAttribution).observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startWixAttribution);
+  } else {
+    startWixAttribution();
+  }
+})();
