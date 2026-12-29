@@ -222,3 +222,15 @@ html body .v13-nav #site-nav .nav-dd-toggle, .v13-nav .nav-toggle { -webkit-tap-
 .auto-own-grid figcaption { margin-top: 12px; color: #9CA3AF; font-size: .85rem; line-height: 1.5; }
 @media (max-width: 860px) { .auto-own-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; } }
 @media (max-width: 420px) { .auto-own-grid { gap: 12px; } .auto-own-grid figcaption { font-size: .78rem; } }
+
+/* Keep the Wix attribution visible without covering the initial mobile Powersports heading. */
+@media (max-width: 768px) {
+  :root:has(#wixheadless-banner-container) main > .channel-hero.channel-hero--powersports {
+    padding-top: 72px;
+    align-items: flex-start;
+  }
+  body:has(main > .channel-hero--powersports) #wixheadless-banner-container {
+    top: calc(var(--nav-h) + 8px) !important;
+    bottom: auto !important;
+  }
+}
