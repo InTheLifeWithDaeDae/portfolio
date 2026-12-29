@@ -449,3 +449,172 @@
     });
   });
 })();
+
+(() => {
+  const header = document.querySelector(".v13-nav");
+  const nav = document.querySelector("#site-nav");
+  const toggle = document.querySelector(".nav-toggle");
+  if (!header || !nav || !toggle) return;
+
+  const mobile = window.matchMedia("(max-width: 1120px)");
+  const groups = Array.from(nav.querySelectorAll(".nav-dd"));
+  let closeTimer = null;
+
+  function setGroup(group, open) {
+    const button = group.querySelector(".nav-dd-toggle");
+    const menu = group.querySelector(".nav-submenu");
+    button.setAttribute("aria-expanded", String(open));
+    menu.hidden = !open;
+    group.classList.toggle("is-open", open);
+  }
+  function closeAll(except = null) {
+    groups.forEach((g) => { if (g !== except) setGroup(g, false); });
+  }
+  function openGroup(group) {
+    clearTimeout(closeTimer);
+    closeAll(group);
+    setGroup(group, true);
+  }
+  function closeMobile() {
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.setAttribute("aria-label", "Open menu");
+  }
+
+  groups.forEach((group) => {
+    const button = group.querySelector(".nav-dd-toggle");
+    const menu = group.querySelector(".nav-submenu");
+    const items = Array.from(menu.querySelectorAll("a"));
+    let openedByFocus = false;
+    let openedByHover = false;
+    let pointerDown = false;
+
+    button.addEventListener("pointerdown", () => { pointerDown = true; });
+    button.addEventListener("pointercancel", () => { pointerDown = false; });
+
+    button.addEventListener("focus", () => {
+      if (!pointerDown && button.matches(":focus-visible")) {
+        const wasOpen = !menu.hidden;
+        openGroup(group);
+        openedByFocus = !wasOpen;
+      }
+    });
+
+    button.addEventListener("click", (event) => {
+      clearTimeout(closeTimer);
+      pointerDown = false;
+      // A mouse hover may already have opened the menu. The first click keeps it open.
+      if (openedByHover && event.detail > 0) {
+        openedByHover = false;
+        openGroup(group);
+        return;
+      }
+      if (openedByFocus && event.detail === 0 && !menu.hidden) {
+        openedByFocus = false;
+        return;
+      }
+      openedByFocus = false;
+      if (menu.hidden) openGroup(group);
+      else setGroup(group, false);
+    });
+
+    group.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "mouse" || mobile.matches) return;
+      clearTimeout(closeTimer);
+      const wasOpen = !menu.hidden;
+      openGroup(group);
+      openedByHover = !wasOpen;
+    });
+    group.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "mouse") clearTimeout(closeTimer);
+    });
+    group.addEventListener("pointerleave", (event) => {
+      if (event.pointerType !== "mouse" || mobile.matches) return;
+      clearTimeout(closeTimer);
+      closeTimer = setTimeout(() => {
+        openedByHover = false;
+        if (!group.contains(document.activeElement) || !document.activeElement.matches(":focus-visible")) {
+          setGroup(group, false);
+        }
+      }, 160);
+    });
+
+    group.addEventListener("focusout", (event) => {
+      if (!group.contains(event.relatedTarget)) {
+        openedByFocus = false;
+        setGroup(group, false);
+        pointerDown = false;
+      }
+    });
+
+    group.addEventListener("keydown", (event) => {
+      const index = items.indexOf(document.activeElement);
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        openGroup(group);
+        openedByFocus = false;
+        openedByHover = false;
+        let next;
+        if (event.key === "ArrowDown") next = index < 0 ? 0 : (index + 1) % items.length;
+        else next = index <= 0 ? items.length - 1 : index - 1;
+        items[next].focus();
+      } else if (index >= 0 && (event.key === "Home" || event.key === "End")) {
+        event.preventDefault();
+        items[event.key === "Home" ? 0 : items.length - 1].focus();
+      } else if (event.key === "Escape" && !menu.hidden) {
+        event.preventDefault();
+        event.stopPropagation();
+        button.focus({ preventScroll: true, focusVisible: false });
+        openedByFocus = false;
+        openedByHover = false;
+        setGroup(group, false);
+      }
+    });
+  });
+
+  nav.querySelectorAll("a.nav-top-link").forEach((a) => {
+    a.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse" && !mobile.matches) {
+        clearTimeout(closeTimer);
+        closeAll();
+      }
+    });
+  });
+
+  nav.querySelectorAll("a").forEach((a) => {
+    a.addEventListener("click", () => {
+      clearTimeout(closeTimer);
+      closeAll();
+    });
+  });
+
+  document.addEventListener("pointerdown", (event) => {
+    if (!header.contains(event.target)) {
+      closeAll();
+      if (nav.classList.contains("open")) closeMobile();
+    }
+  });
+
+  toggle.addEventListener("click", () => {
+    clearTimeout(closeTimer);
+    closeAll();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    const opened = groups.find((g) => g.classList.contains("is-open"));
+    if (opened) {
+      opened.querySelector(".nav-dd-toggle").focus({ preventScroll: true });
+      closeAll();
+    } else if (nav.classList.contains("open")) {
+      closeMobile();
+      toggle.focus();
+    }
+  });
+
+  mobile.addEventListener("change", () => {
+    clearTimeout(closeTimer);
+    closeAll();
+    closeMobile();
+  });
+})();

@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="v13.css">
   <link rel="stylesheet" href="v14.css?v=20261228move">
+  <link rel="stylesheet" href="v15.css?v=20261228r2">
 </head>
 <body class="brands-page v14-sub">
   <a class="skip" href="#brands-title">Skip to brands and productions</a>
@@ -24,16 +25,39 @@
         <span></span><span></span>
       </button>
       <nav id="site-nav" class="nav-links" aria-label="Primary">
-        <a href="index.html#work">Work</a>
-        <a href="small-block-city.html">Small Block City</a>
-        <a href="aerospace.html">Aerospace</a>
-        <a href="brands-and-productions.html" aria-current="page">Brands</a>
-        <a href="creators.html">Creators</a>
-        <a href="partnerships.html">Sponsors</a>
-        <a href="about.html#for-the-culture">Culture</a>
-        <a href="about.html">About</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
+          <ul class="nav-primary">
+            <li class="nav-dd nav-dd--work">
+              <button class="nav-dd-toggle" type="button" id="nav-work-toggle" aria-expanded="false" aria-controls="nav-work-menu">Work <span class="nav-caret" aria-hidden="true"></span></button>
+              <ul class="nav-submenu" id="nav-work-menu" hidden>
+                <li><a href="index.html#work">Selected Films</a></li>
+                <li><a href="automotive.html">Automotive &amp; Car Culture</a></li>
+                <li><a href="powersports.html">Powersports &amp; Minibike Culture</a></li>
+                <li><a href="commercial-broadcast.html">Commercial &amp; Broadcast</a></li>
+                <li><a href="artists-music.html">Music Videos &amp; Artist Visuals</a></li>
+                <li><a href="on-camera-community.html">On-Camera, Hosting &amp; Community</a></li>
+              </ul>
+            </li>
+            <li><a class="nav-top-link" href="small-block-city.html">Small Block City</a></li>
+            <li><a class="nav-top-link" href="aerospace.html">Aerospace</a></li>
+            <li class="nav-dd nav-dd--partnerships">
+              <button class="nav-dd-toggle is-active" type="button" id="nav-partnerships-toggle" aria-expanded="false" aria-controls="nav-partnerships-menu">Partnerships <span class="nav-caret" aria-hidden="true"></span></button>
+              <ul class="nav-submenu" id="nav-partnerships-menu" hidden>
+                <li><a href="partnerships.html">Sponsors &amp; Partnerships</a></li>
+                <li><a href="brands-and-productions.html" aria-current="page">Brands &amp; Productions</a></li>
+                <li><a href="creators.html">Creators &amp; Friends</a></li>
+                <li><a href="partnerships.html#hub">Creator &amp; Race Shop Placement Hub</a></li>
+              </ul>
+            </li>
+            <li class="nav-dd nav-dd--about">
+              <button class="nav-dd-toggle" type="button" id="nav-about-toggle" aria-expanded="false" aria-controls="nav-about-menu">About <span class="nav-caret" aria-hidden="true"></span></button>
+              <ul class="nav-submenu" id="nav-about-menu" hidden>
+                <li><a href="about.html">About Davon</a></li>
+                <li><a href="about.html#for-the-culture">For the Culture</a></li>
+              </ul>
+            </li>
+            <li><a class="nav-top-link" href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
     </div>
   </header>
 
@@ -45,328 +69,117 @@
         <p class="case-back"><a class="text-link" href="index.html">← Back to Home</a></p>
         <p class="eyebrow">Brands, Productions &amp; Credits</p>
         <h1 id="brands-title">Brands &amp; Productions</h1>
-        <p class="lede">A selection of brands, networks, productions, platforms and organizations connected to Davon Hunt's work across automotive, powersports, motorsports, television, streaming, broadcast and production. GoPowerSports and Volts Mini Bikes are official sponsors; other listings reflect production credits, commercial work, and real-life creator collaborations.</p>
+        <p class="lede">A selection of brands, networks, productions, platforms and organizations connected to Davon Hunt's work across automotive, powersports, motorsports, television, streaming, broadcast and production. GoPowerSports and Volts Mini Bikes are official sponsors; other listings reflect production credits, media coverage, and appearances in automotive and powersports culture. Open to new sponsorship partners.</p>
         <nav class="lane-nav" aria-label="Browse brands and creators">
-            <a href="partnerships.html#current-sponsors">Current Sponsors</a>
+            <a href="#official-sponsors">Official Sponsorships</a>
+            <a href="#production-credits">Production Credits</a>
+            <a href="#media-coverage">Media &amp; Products</a>
+            <a href="#brands">Brand Network</a>
             <a href="creators.html">Creators &amp; Friends</a>
-            <a href="#brands">Brands &amp; Production Partners</a>
           </nav>
         </div>
     </section>
 
-    <section class="sbc-section sbc-alt creator-section" id="creator-relationships" aria-labelledby="creator-relationships-title">
-      <div class="wrap">
-        <div class="cf-callout">
-          <div class="sbc-head">
-            <p class="sbc-kicker">Creators &amp; Friends · By Content Type</p>
-            <h2 id="creator-relationships-title">Creators &amp; Friends</h2>
-            <p class="sbc-copy">The friends, creators, builders, racers, and filmmakers Davon knows personally now have their own page, organized by the content types he shoots and rides in, with link-up photo spotlights.</p>
-            <div class="cf-callout-actions">
-              <a class="btn btn-gold" href="creators.html">Explore Creators &amp; Friends <span aria-hidden="true">→</span></a>
-              <a class="btn btn-ghost" href="creators.html#karteros-linkup">See the Karteros Link-Up</a>
-            </div>
-          </div>
-          <ul class="cf-callout-lanes" aria-label="Creator content types">
-            <li><a href="creators.html#lane-powersports">Powersports &amp; Mini Bikes <span>9 <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="creators.html#lane-offroad">Off-Road Powersports <span>2 <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="creators.html#lane-automotive">Automotive &amp; Car Culture <span>4 <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="creators.html#lane-karting">Karting &amp; Action <span>2 <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="creators.html#lane-film">Film &amp; Documentary <span>2 <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="creators.html#lane-community">Community Events <span>1 <span aria-hidden="true">→</span></span></a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section roster surface surface-cinema" id="brands" aria-labelledby="powersports-title">
+    <section class="section roster surface surface-cinema v15-roster" id="official-sponsors" aria-labelledby="official-sponsors-title">
       <div class="wrap">
         <div class="roster-head">
-          <p class="eyebrow">Brands &amp; Production Partners · 01</p>
-          <h2 id="powersports-title">Automotive, Powersports &amp; Motorsports Brands</h2>
+          <p class="eyebrow">Featured</p>
+          <h2 id="official-sponsors-title">Official Sponsorships</h2>
         </div>
-        <div class="partner-grid brand-grid">
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Powersports</p>
-            <div class="partner-logo partner-logo--wide partner-logo--surron"><img src="assets/logos/surron.svg" alt="Surron" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Surron</h3>
-            <p class="partner-note brand-spotlight">Maker of electric dirt bikes and light electric motorcycles. Davon currently has a Surron and features it as a look at the demo and press-loan placement format.</p>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Automotive</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/toyota.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Toyota</h3>
-            <p class="partner-note brand-spotlight">Global automaker known for vehicles including the Prius. Davon worked as a production assistant on automotive photography featuring the Toyota Prius.</p>
-            <div class="brand-links"><a href="https://www.toyota.com/" target="_blank" rel="noopener noreferrer" aria-label="Toyota — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Automotive</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/nissan.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Nissan</h3>
-            <p class="partner-note brand-spotlight">Global automaker and maker of the Nissan Ariya. Davon worked as a production assistant on automotive photography featuring the Ariya.</p>
-            <div class="brand-links"><a href="https://www.nissanusa.com/" target="_blank" rel="noopener noreferrer" aria-label="Nissan — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Automotive</p>
-            <div class="partner-logo"><img src="assets/logos/polestar.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Polestar</h3>
-            <p class="partner-note brand-spotlight">Electric performance car brand. Davon worked as a production assistant on automotive photography for the Polestar 3.</p>
-            <div class="brand-links"><a href="https://www.polestar.com/us/" target="_blank" rel="noopener noreferrer" aria-label="Polestar — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Racing Fuels</p>
-            <div class="partner-logo"><img src="assets/logos/vp-racing-fuels.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">VP Racing Fuels</h3>
-            <p class="partner-note brand-spotlight">Maker of race fuels, additives, and performance lubricants. Davon has worked with VP Racing Fuels as part of his motorsports brand experience.</p>
-            <div class="brand-links"><a href="https://vpracingfuels.com/" target="_blank" rel="noopener noreferrer" aria-label="VP Racing Fuels — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Motorsports Performance</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/amsoil.svg" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">AMSOIL</h3>
-            <p class="partner-note brand-spotlight">Maker of synthetic oils and lubricants for automotive and powersports engines. Davon has worked with AMSOIL within his motorsports brand experience.</p>
-            <div class="brand-links"><a href="https://www.amsoil.com/about/" target="_blank" rel="noopener noreferrer" aria-label="AMSOIL — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Small Engines</p>
-            <div class="partner-logo"><img src="assets/logos/briggs-stratton.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Briggs &amp; Stratton</h3>
-            <p class="partner-note brand-spotlight">Small-engine manufacturer whose engines are used across outdoor equipment and karting. Davon has worked with Briggs &amp; Stratton in the small-engine and motorsports space.</p>
-            <div class="brand-links"><a href="https://www.briggsandstratton.com/en-us/" target="_blank" rel="noopener noreferrer" aria-label="Briggs &amp; Stratton — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
+        <div class="credit-grid brand-grid v15-brand-grid">
+          <article class="credit-card brand-upgraded">
             <p class="partner-tag">Official Sponsor</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/gopowersports.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">GoPowerSports</h3>
-            <p class="partner-note brand-spotlight">Official sponsor and family-owned mini bike and go-kart specialist. Davon previously served as its Content Creator &amp; Social Media Manager and helped start the GPS 660 event series.</p>
+            <p class="partner-note brand-spotlight">Official sponsor; Davon previously served as its Content Creator &amp; Social Media Manager and helped start the GPS 660 event series.</p>
             <div class="brand-links"><a href="https://www.gopowersports.com/" target="_blank" rel="noopener noreferrer" aria-label="GoPowerSports — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/gopowersports/" target="_blank" rel="noopener noreferrer" aria-label="GoPowerSports — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@GoPowerSports" target="_blank" rel="noopener noreferrer" aria-label="GoPowerSports — YouTube">YouTube <span aria-hidden="true">↗</span></a></div>
           </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">International · Ireland</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/tillotson.svg" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Tillotson Motorsports</h3>
-            <p class="partner-note brand-spotlight">Ireland-based powersports engine and karting brand, active social creator, and host of racing events in Ireland. Davon has done promotional work with Tillotson, extending his network to international motorsports.</p>
-            <div class="brand-links"><a href="https://tillotson.ie/" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/tillotson_racing/" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@tillotsonracing" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@tillotsonracing" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — TikTok">TikTok <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Powersports</p>
-            <div class="partner-logo"><img src="assets/logos/small-engine-cams.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Small Engine Cams</h3>
-            <p class="partner-note brand-spotlight">Gardena, California maker of custom racing cams for mini bikes and karts. Davon has worked with the company through his powersports brand experience.</p>
-            <div class="brand-links"><a href="https://www.smallenginecams.com/" target="_blank" rel="noopener noreferrer" aria-label="Small Engine Cams — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Motor Sports</p>
-            <div class="partner-logo partner-logo--custom"><img src="assets/logos/big-daddy-motorsports-custom.svg" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Big Daddy Motor Sports</h3>
-            <p class="partner-note brand-spotlight">Motorsports brand in Davon&#x27;s network. Davon has worked with Big Daddy Motor Sports and designed a custom logo for the company.</p>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Mini Bikes</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/gts-hobbies.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">GTS Hobbies</h3>
-            <p class="partner-note brand-spotlight">Fort Worth, Texas seller of mini bikes and parts. Davon has worked with GTS Hobbies and featured a GTS mini bike purchase on his YouTube channel.</p>
-            <div class="brand-links"><a href="https://gtshobbiesminibikes.com/" target="_blank" rel="noopener noreferrer" aria-label="GTS Hobbies — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Mini Bike Event</p>
-            <div class="partner-logo"><img src="assets/logos/joes-mini-bike-reunion.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Joe's Mini Bike Reunion</h3>
-            <p class="partner-note brand-spotlight">Long-running mini bike gathering held from 2012 to 2024. Davon has worked with the event, which remains part of his mini bike community history.</p>
-            <div class="brand-links"><a href="https://joesminibikereunion.com/" target="_blank" rel="noopener noreferrer" aria-label="Joe&#x27;s Mini Bike Reunion — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Event Sponsor · Community Coverage</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>K&amp;N Filters</span></div>
-            <h3 class="partner-name">K&amp;N Filters</h3>
-            <p class="partner-note brand-spotlight">Performance filtration brand that sponsored Joe's Mini Bike Reunion, supporting the Southern California mini bike community events Davon covered and participated in.</p>
-            <div class="brand-links"><a href="https://www.knfilters.com/" target="_blank" rel="noopener noreferrer" aria-label="K&amp;N Filters — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/knfilters/" target="_blank" rel="noopener noreferrer" aria-label="K&amp;N Filters — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Event Sponsor · Community Coverage</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Pioneer</span></div>
-            <h3 class="partner-name">Pioneer</h3>
-            <p class="partner-note brand-spotlight">Audio and electronics brand that sponsored Joe's Mini Bike Reunion, supporting the community gatherings Davon documented.</p>
-            <div class="brand-links"><a href="https://usa.pioneer/" target="_blank" rel="noopener noreferrer" aria-label="Pioneer — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/pioneercaraudio/" target="_blank" rel="noopener noreferrer" aria-label="Pioneer — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Powersports</p>
-            <div class="partner-logo"><img src="assets/logos/arc-racing.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">ARC Racing</h3>
-            <p class="partner-note brand-spotlight">Maker of billet performance parts for go-karts and mini bikes. Davon has worked with ARC Racing as part of his powersports brand experience.</p>
-            <div class="brand-links"><a href="https://www.arcracing.com/" target="_blank" rel="noopener noreferrer" aria-label="ARC Racing — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Karting</p>
-            <div class="partner-logo"><img src="assets/logos/karteros-kart.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Karteros Kart</h3>
-            <p class="partner-note brand-spotlight">Los Angeles brand offering racing go-karts, parts, and accessories. Davon has worked with Karteros Kart as part of his motorsports experience.</p>
-            <div class="brand-links"><a href="https://karteros.ca/" target="_blank" rel="noopener noreferrer" aria-label="Karteros Kart — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Karting Technology</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/alfano.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Alfano</h3>
-            <p class="partner-note brand-spotlight">Karting technology brand. Davon has worked with Alfano, adding karting technology to his motorsports experience.</p>
-            <div class="brand-links"><a href="https://www.alfano.com/en/" target="_blank" rel="noopener noreferrer" aria-label="Alfano — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Automotive Care</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/mothers.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Mothers</h3>
-            <p class="partner-note brand-spotlight">Automotive care brand known for waxes, polishes, and detailing products. Davon has worked with Mothers, including an in-frame Mothers Speed product placement.</p>
-            <div class="brand-links"><a href="https://mothers.com/" target="_blank" rel="noopener noreferrer" aria-label="Mothers — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Tools &amp; Equipment</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/harbor-freight.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Harbor Freight Tools</h3>
-            <p class="partner-note brand-spotlight">Tool and equipment retailer and home of Predator small engines. Davon has worked with Harbor Freight Tools as part of his brand experience.</p>
-            <div class="brand-links"><a href="https://www.harborfreight.com/" target="_blank" rel="noopener noreferrer" aria-label="Harbor Freight Tools — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Featured Engine Platform · Mini Bike Builds</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Predator Engines</span></div>
-            <h3 class="partner-name">Predator Engines</h3>
-            <p class="partner-note brand-spotlight">Harbor Freight's small-engine brand at the heart of countless mini bike and go-kart builds featured across Davon's powersports content and community events.</p>
-            <div class="brand-links"><a href="https://www.harborfreight.com/brands/predator/engines.html" target="_blank" rel="noopener noreferrer" aria-label="Predator Engines — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <a class="partner-card partner-card--link" href="https://www.inthelifewithdaedae.net" target="_blank" rel="noopener noreferrer">
-            <p class="partner-tag">Creator Brand</p>
-            <div class="partner-logo"><img src="assets/logos/inthelifewithdaedae.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">InTheLifeWithDaeDae<svg class="ext-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3L6.5 9.5M11 9v4H3V5h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
-            <p class="partner-note">Motorsports journey, content &amp; merch</p>
-          </a>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Brand Network</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Royal JZ</span></div>
-            <h3 class="partner-name">Royal JZ</h3>
-            <p class="partner-note brand-spotlight">Mini bike builder and creator. Royal JZ is part of Davon Hunt&#x27;s brand and partner network.</p>
-            <div class="brand-links"><a href="https://www.youtube.com/@RoyalJZ" target="_blank" rel="noopener noreferrer" aria-label="Royal JZ — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/royaljz_/" target="_blank" rel="noopener noreferrer" aria-label="Royal JZ — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Go-Karts</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Proton Go Karts</span></div>
-            <h3 class="partner-name">Proton Go Karts</h3>
-            <p class="partner-note brand-spotlight">Custom go-kart brand known for reengineering its own ideas about go-karts. Proton Go Karts is part of Davon Hunt's brand and partner network.</p>
-            <div class="brand-links"><a href="https://www.instagram.com/protongokarts/" target="_blank" rel="noopener noreferrer" aria-label="Proton Go Karts — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@protongokarts" target="_blank" rel="noopener noreferrer" aria-label="Proton Go Karts — YouTube">YouTube <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Powersports</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Coleman Powersports</span></div>
-            <h3 class="partner-name">Coleman Powersports</h3>
-            <p class="partner-note brand-spotlight">Maker of mini bikes, go-karts, ATVs, and dirt bikes that also actively produces social media and creator content. Coleman Powersports is part of Davon Hunt's powersports brand network.</p>
-            <div class="brand-links"><a href="https://colemanpowersportsusa.com/" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/colemanpowersports_usa/" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@ColemanPowersportsUSA" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@colemanpowersports" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — TikTok">TikTok <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Motorsports Venue</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Yello Belly Drag Strip</span></div>
-            <h3 class="partner-name">Yello Belly Drag Strip</h3>
-            <p class="partner-note brand-spotlight">Drag strip in Grand Prairie, Texas, and the home of the GPS 660 mini bike drag race. Davon has raced and filmed there, including the night launch sequence on the Powersports page.</p>
-            <div class="brand-links"><a href="https://www.yellobellydragstrip.net/" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/yellobelly.dragstrip/" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.facebook.com/www.yellobellydragstrip.net" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Facebook">Facebook <span aria-hidden="true">↗</span></a><a href="powersports.html#placement-strip">Track Photos <span aria-hidden="true">→</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Product &amp; Creator Media Coverage</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Pedal Commander</span></div>
-            <h3 class="partner-name">Pedal Commander</h3>
-            <p class="partner-note brand-spotlight">Throttle response controller brand. Davon covered media for a Pedal Commander-sponsored shoot day with HelloImJensen.</p>
-            <div class="brand-links"><a href="https://pedalcommander.com/" target="_blank" rel="noopener noreferrer" aria-label="Pedal Commander — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/pedalcommander/" target="_blank" rel="noopener noreferrer" aria-label="Pedal Commander — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="automotive.html#jensen-pedal-commander">View shoot <span aria-hidden="true">→</span></a></div>
-          </article>
-          <article class="partner-card brand-upgraded">
-            <p class="partner-tag">Automotive Brand Featured · Media Coverage</p>
-            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Dodge</span></div>
-            <h3 class="partner-name">Dodge</h3>
-            <p class="partner-note brand-spotlight">American automotive brand. Dodge vehicles are featured across Davon&#x27;s automotive shoots and creator coverage.</p>
-            <div class="brand-links"><a href="https://www.dodge.com/" target="_blank" rel="noopener noreferrer" aria-label="Dodge — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/dodgeofficial/" target="_blank" rel="noopener noreferrer" aria-label="Dodge — Instagram @dodgeofficial">Instagram <span aria-hidden="true">↗</span></a><a href="automotive.html#helloimjensen" aria-label="A Day InTheLife with HelloImJensen">A Day InTheLife <span aria-hidden="true">→</span></a></div>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Official Sponsor</p>
+            <div class="partner-logo"><img src="assets/logos/volts-mini-bikes.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Volts Mini Bikes</h3>
+            <p class="partner-note brand-spotlight">Official sponsor and a recurring setting for Davon's content, including the Small Block City portrait series.</p>
+            <div class="brand-links"><a href="partnerships.html#volts">Official Sponsors <span aria-hidden="true">→</span></a></div>
           </article>
         </div>
+        <p class="sbc-more"><a class="text-link" href="partnerships.html#current-sponsors">See Sponsors &amp; Partnerships <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
-    <section class="section roster surface surface-cinema" aria-labelledby="production-title">
+    <section class="section roster surface surface-cinema v15-roster" id="production-credits" aria-labelledby="production-credits-title">
       <div class="wrap">
         <div class="roster-head">
-          <p class="eyebrow">02 · Television, Streaming, Broadcast &amp; Production</p>
-          <h2 id="production-title">Television, Streaming, Broadcast &amp; Production</h2>
+          <p class="eyebrow">Featured</p>
+          <h2 id="production-credits-title">Production &amp; Photography Credits</h2>
         </div>
-        <div class="credit-grid brand-grid">
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Streaming</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/peacock.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Peacock</h3>
-            <p class="partner-note brand-spotlight">Streaming service for television, film, news, and live sports. Peacock is among the streaming and broadcast credits in Davon&#x27;s production experience.</p>
-            <div class="brand-links"><a href="https://www.peacocktv.com/" target="_blank" rel="noopener noreferrer" aria-label="Peacock — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Streaming Network</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/zeus-network.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">The Zeus Network</h3>
-            <p class="partner-note brand-spotlight">Streaming network for original entertainment. Davon worked as 2nd AC, Grip &amp; Electric, and in Media Management on multicamera productions with up to 13 cameras.</p>
-            <div class="brand-links"><a href="https://www.thezeusnetwork.com/" target="_blank" rel="noopener noreferrer" aria-label="The Zeus Network — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Broadcast</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/nowthatstv.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">NowThatsTV</h3>
-            <p class="partner-note brand-spotlight">Television and streaming network. Davon worked there as DIT, AD, and Live Stream &amp; Social Media Manager.</p>
-            <div class="brand-links"><a href="https://nowthatstvplus.com/" target="_blank" rel="noopener noreferrer" aria-label="NowThatsTV — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Broadcast News</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/abc7.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">ABC7 News</h3>
-            <p class="partner-note brand-spotlight">Los Angeles broadcast news station. ABC7 was part of Davon&#x27;s early filmmaking and broadcast development.</p>
-            <div class="brand-links"><a href="https://abc7.com/" target="_blank" rel="noopener noreferrer" aria-label="ABC7 News — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Streaming Network</p>
-            <div class="partner-logo"><img src="assets/logo-for-us-by-us-network.jpg" alt="" width="900" height="900" loading="lazy" decoding="async" style="border-radius: 8px;"></div>
-            <h3 class="partner-name">For Us By Us Network</h3>
-            <p class="partner-note brand-spotlight">Streaming network where Davon worked through MotiMedia as Camera Operator, Assistant Camera, and Grip &amp; Electric.</p>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Production</p>
-            <div class="partner-logo partner-logo--plate"><img src="assets/logos/motimedia.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">MotiMedia</h3>
-            <p class="partner-note brand-spotlight">Production company where Davon handled camera operation, assistant camera, and grip &amp; electric work, including productions for For Us By Us Network.</p>
-          </article>
+        <div class="credit-grid brand-grid v15-brand-grid">
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Small Block City · Feature Documentary</p>
             <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Clutch Gang</span></div>
             <h3 class="partner-name">Clutch Gang</h3>
-            <p class="partner-note brand-spotlight">Small Block City&#x27;s feature documentary and an Official Selection of Slamdance and the Pan African Film Festival 2027. Davon is credited as Associate Producer, 2nd Unit Director (two unit director credits), and Camera Operator.</p>
+            <p class="partner-note brand-spotlight">Associate Producer, 2nd Unit Director (two unit director credits), and Camera Operator. Official Selection of Slamdance and the Pan African Film Festival 2027.</p>
             <div class="brand-links"><a href="clutch-gang.html" aria-label="Clutch Gang — Case Study">Case Study <span aria-hidden="true">→</span></a><a href="https://www.clutchgangmovie.com/" target="_blank" rel="noopener noreferrer" aria-label="Clutch Gang — Film Website">Film Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">PA · Automotive Photography</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/toyota.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Toyota</h3>
+            <p class="partner-note brand-spotlight">Production assistant (PA) on automotive photography featuring the Toyota Prius.</p>
+            <div class="brand-links"><a href="https://www.toyota.com/" target="_blank" rel="noopener noreferrer" aria-label="Toyota — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">PA · Automotive Photography</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/nissan.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Nissan</h3>
+            <p class="partner-note brand-spotlight">Production assistant (PA) on automotive photography featuring the Nissan Ariya.</p>
+            <div class="brand-links"><a href="https://www.nissanusa.com/" target="_blank" rel="noopener noreferrer" aria-label="Nissan — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">PA · Automotive Photography</p>
+            <div class="partner-logo"><img src="assets/logos/polestar.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Polestar</h3>
+            <p class="partner-note brand-spotlight">Production assistant (PA) on automotive photography for the Polestar 3.</p>
+            <div class="brand-links"><a href="https://www.polestar.com/us/" target="_blank" rel="noopener noreferrer" aria-label="Polestar — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Sports Media</p>
             <div class="partner-logo"><img src="assets/logos/fresh-focus-sports.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Fresh Focus Sports</h3>
-            <p class="partner-note brand-spotlight">Sports production company based in New York and Los Angeles. Davon produced and shot its documentary Beating the Odds, following Washington Prep&#x27;s 2019 CIF State Playoff run.</p>
+            <p class="partner-note brand-spotlight">Producer &amp; Camera Operator on its sports documentary Beating the Odds, following Washington Prep's 2019 CIF State Playoff run.</p>
             <div class="brand-links"><a href="https://freshfocussports.com/" target="_blank" rel="noopener noreferrer" aria-label="Fresh Focus Sports — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Aerospace</p>
             <div class="partner-logo"><img src="assets/logos/virgin-orbit.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Virgin Orbit</h3>
-            <p class="partner-note brand-spotlight">Aerospace company that launched satellites from a modified 747. Davon worked there from 2022 to 2023 as Cinematographer &amp; Assistant Editor, capturing production on the launch tarmac.</p>
+            <p class="partner-note brand-spotlight">Cinematographer &amp; Assistant Editor, 2022–2023, capturing production on the launch tarmac.</p>
             <div class="brand-links"><a href="aerospace.html" aria-label="Virgin Orbit — View the Aerospace story">View Work <span aria-hidden="true">→</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Production</p>
-            <div class="partner-logo partner-logo--mono" aria-hidden="true"><span>DOP</span></div>
-            <h3 class="partner-name">Drones Of Peace</h3>
-            <p class="partner-note brand-spotlight">Production company in Davon&#x27;s network. Davon has worked with Drones Of Peace as part of his production experience.</p>
+            <p class="partner-tag">Streaming Network</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/zeus-network.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">The Zeus Network</h3>
+            <p class="partner-note brand-spotlight">2nd AC, Grip &amp; Electric, and Media Management on multicamera productions with up to 13 cameras.</p>
+            <div class="brand-links"><a href="https://www.thezeusnetwork.com/" target="_blank" rel="noopener noreferrer" aria-label="The Zeus Network — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Broadcast</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/nowthatstv.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">NowThatsTV</h3>
+            <p class="partner-note brand-spotlight">DIT, AD, and Live Stream &amp; Social Media Manager.</p>
+            <div class="brand-links"><a href="https://nowthatstvplus.com/" target="_blank" rel="noopener noreferrer" aria-label="NowThatsTV — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Production</p>
-            <div class="partner-logo"><img src="assets/logos/with-an-egg-productions.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">With An Egg Productions</h3>
-            <p class="partner-note brand-spotlight">Production company in Davon&#x27;s network. Davon has worked with With An Egg Productions as part of his production experience.</p>
+            <div class="partner-logo"><img src="assets/logos/motimedia-v15.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">MotiMedia</h3>
+            <p class="partner-note brand-spotlight">Camera Operator, Assistant Camera, and Grip &amp; Electric, including productions for For Us By Us Network.</p>
           </article>
           <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Production</p>
-            <div class="partner-logo"><img src="assets/logos/jb5-productions.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">JB5 Productions</h3>
-            <p class="partner-note brand-spotlight">Production company in Davon&#x27;s network. Davon has worked with JB5 Productions as part of his production experience.</p>
+            <p class="partner-tag">Streaming Network</p>
+            <div class="partner-logo"><img src="assets/logos/for-us-by-us-network-v15.png" alt="" width="702" height="452" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">For Us By Us Network</h3>
+            <p class="partner-note brand-spotlight">Through MotiMedia: Camera Operator, Assistant Camera, and Grip &amp; Electric.</p>
           </article>
           <a class="credit-card credit-card--imdb" href="https://www.imdb.com/name/nm13055824/" target="_blank" rel="noopener noreferrer">
             <p class="partner-tag">Credits</p>
@@ -378,10 +191,265 @@
       </div>
     </section>
 
-    <section class="section roster surface surface-cinema" aria-labelledby="press-title">
+    <section class="section roster surface surface-cinema v15-roster" id="production-companies" aria-labelledby="production-title">
       <div class="wrap">
         <div class="roster-head">
-          <p class="eyebrow">Press &amp; Publications</p>
+          <p class="eyebrow" id="music-title">Productions, Media &amp; Events</p>
+          <h2 id="production-title">Production Companies &amp; Networks</h2>
+        </div>
+        <div class="credit-grid brand-grid v15-brand-grid">
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Streaming</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/peacock.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Peacock</h3>
+            <p class="partner-note brand-spotlight">Among the streaming and broadcast credits in Davon's production experience.</p>
+            <div class="brand-links"><a href="https://www.peacocktv.com/" target="_blank" rel="noopener noreferrer" aria-label="Peacock — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Broadcast News</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/abc7.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">ABC7 News</h3>
+            <p class="partner-note brand-spotlight">Part of Davon's early filmmaking and broadcast development.</p>
+            <div class="brand-links"><a href="https://abc7.com/" target="_blank" rel="noopener noreferrer" aria-label="ABC7 News — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Production</p>
+            <div class="partner-logo"><img src="assets/logos/jb5-productions-v15.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">JB5 Productions</h3>
+            <p class="partner-note brand-spotlight">Production company in Davon's network.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Production</p>
+            <div class="partner-logo"><img src="assets/logos/with-an-egg-productions.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">With An Egg Productions</h3>
+            <p class="partner-note brand-spotlight">Production company in Davon's network.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Production</p>
+            <div class="partner-logo partner-logo--mono" aria-hidden="true"><span>DOP</span></div>
+            <h3 class="partner-name">Drones Of Peace</h3>
+            <p class="partner-note brand-spotlight">Production company in Davon's network.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Music Label</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/7firm.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">7Firm</h3>
+            <p class="partner-note brand-spotlight">Music label in Davon's network.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Music Label</p>
+            <div class="partner-logo"><img src="assets/logos/lead-music-group.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Lead Music Group</h3>
+            <p class="partner-note brand-spotlight">Davon has worked with Lead Music Group as part of his music industry experience.</p>
+            <div class="brand-links"><a href="https://www.leadmusicgroup.com/" target="_blank" rel="noopener noreferrer" aria-label="Lead Music Group — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roster surface surface-cinema v15-roster" id="media-coverage" aria-labelledby="media-coverage-title">
+      <div class="wrap">
+        <div class="roster-head">
+          <p class="eyebrow">Productions, Media &amp; Events</p>
+          <h2 id="media-coverage-title">Media Coverage &amp; Featured Products</h2>
+        </div>
+        <div class="credit-grid brand-grid v15-brand-grid">
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Product &amp; Creator Media Coverage</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Pedal Commander</span></div>
+            <h3 class="partner-name">Pedal Commander</h3>
+            <p class="partner-note brand-spotlight">Pedal Commander supplied products to HelloImJensen, and Davon covered the media.</p>
+            <div class="brand-links"><a href="https://pedalcommander.com/" target="_blank" rel="noopener noreferrer" aria-label="Pedal Commander — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/pedalcommander/" target="_blank" rel="noopener noreferrer" aria-label="Pedal Commander — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="automotive.html#jensen-pedal-commander">View shoot <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Automotive Brand Featured · Media Coverage</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Dodge</span></div>
+            <h3 class="partner-name">Dodge</h3>
+            <p class="partner-note brand-spotlight">Davon's media coverage features Dodge vehicles across automotive shoots and creator coverage.</p>
+            <div class="brand-links"><a href="https://www.dodge.com/" target="_blank" rel="noopener noreferrer" aria-label="Dodge — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/dodgeofficial/" target="_blank" rel="noopener noreferrer" aria-label="Dodge — Instagram @dodgeofficial">Instagram <span aria-hidden="true">↗</span></a><a href="automotive.html#helloimjensen" aria-label="A Day InTheLife with HelloImJensen">A Day InTheLife <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Automotive Care</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/mothers.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Mothers</h3>
+            <p class="partner-note brand-spotlight">Davon worked with Mothers, including an in-frame Mothers Speed product placement.</p>
+            <div class="brand-links"><a href="https://mothers.com/" target="_blank" rel="noopener noreferrer" aria-label="Mothers — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Powersports</p>
+            <div class="partner-logo partner-logo--wide partner-logo--surron"><img src="assets/logos/surron-official.png" alt="Surron" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Surron</h3>
+            <p class="partner-note brand-spotlight">Davon currently has a Surron and features it as a look at the demo and press-loan placement format.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Featured Engine Platform · Mini Bike Builds</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/predator.png" alt="" width="349" height="36" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Predator Engines</h3>
+            <p class="partner-note brand-spotlight">Featured across Davon's mini bike and go-kart builds, powersports content, and community events.</p>
+            <div class="brand-links"><a href="https://www.harborfreight.com/brands/predator/engines.html" target="_blank" rel="noopener noreferrer" aria-label="Predator Engines — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Event Sponsor · Community Coverage</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>K&amp;N Filters</span></div>
+            <h3 class="partner-name">K&amp;N Filters</h3>
+            <p class="partner-note brand-spotlight">Sponsored Joe's Mini Bike Reunion, supporting the Southern California mini bike community events Davon covered and participated in.</p>
+            <div class="brand-links"><a href="https://www.knfilters.com/" target="_blank" rel="noopener noreferrer" aria-label="K&amp;N Filters — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/knfilters/" target="_blank" rel="noopener noreferrer" aria-label="K&amp;N Filters — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Event Sponsor · Community Coverage</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Pioneer</span></div>
+            <h3 class="partner-name">Pioneer</h3>
+            <p class="partner-note brand-spotlight">Sponsored Joe's Mini Bike Reunion, supporting the community gatherings Davon documented.</p>
+            <div class="brand-links"><a href="https://usa.pioneer/" target="_blank" rel="noopener noreferrer" aria-label="Pioneer — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/pioneercaraudio/" target="_blank" rel="noopener noreferrer" aria-label="Pioneer — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roster surface surface-cinema v15-roster" id="venues-events" aria-labelledby="venues-events-title">
+      <div class="wrap">
+        <div class="roster-head">
+          <p class="eyebrow">Productions, Media &amp; Events</p>
+          <h2 id="venues-events-title">Venues &amp; Events</h2>
+        </div>
+        <div class="credit-grid brand-grid v15-brand-grid">
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Motorsports Venue</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Yello Belly Drag Strip</span></div>
+            <h3 class="partner-name">Yello Belly Drag Strip</h3>
+            <p class="partner-note brand-spotlight">Davon has raced and filmed at this Grand Prairie, Texas home of GPS 660, including the night launch sequence on the Powersports page.</p>
+            <div class="brand-links"><a href="https://www.yellobellydragstrip.net/" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/yellobelly.dragstrip/" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.facebook.com/www.yellobellydragstrip.net" target="_blank" rel="noopener noreferrer" aria-label="Yello Belly Drag Strip — Facebook">Facebook <span aria-hidden="true">↗</span></a><a href="powersports.html#placement-strip">Track Photos <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Motorsports Venue</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Texas Motorplex</span></div>
+            <h3 class="partner-name">Texas Motorplex</h3>
+            <p class="partner-note brand-spotlight">Davon has filmed racing videos at this Ennis, Texas drag strip.</p>
+            <div class="brand-links"><a href="https://www.texasmotorplex.com/" target="_blank" rel="noopener noreferrer" aria-label="Texas Motorplex — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Mini Bike Event</p>
+            <div class="partner-logo"><img src="assets/logos/joes-mini-bike-reunion.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Joe's Mini Bike Reunion</h3>
+            <p class="partner-note brand-spotlight">Davon has worked with this mini bike gathering (2012–2024), which remains part of his mini bike community history.</p>
+            <div class="brand-links"><a href="https://joesminibikereunion.com/" target="_blank" rel="noopener noreferrer" aria-label="Joe&#x27;s Mini Bike Reunion — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roster surface surface-cinema v15-roster" id="brands" aria-labelledby="powersports-title">
+      <div class="wrap">
+        <div class="roster-head">
+          <p class="eyebrow">Wider Network</p>
+          <h2 id="powersports-title">Brand Network</h2>
+        </div>
+        <div class="credit-grid brand-grid v15-brand-grid">
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Racing Fuels</p>
+            <div class="partner-logo"><img src="assets/logos/vp-racing-fuels.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">VP Racing Fuels</h3>
+            <p class="partner-note brand-spotlight">Brand network.</p>
+            <div class="brand-links"><a href="https://vpracingfuels.com/" target="_blank" rel="noopener noreferrer" aria-label="VP Racing Fuels — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Motorsports Performance</p>
+            <div class="partner-logo partner-logo--wide partner-logo--amsoil"><img src="assets/logos/amsoil.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">AMSOIL</h3>
+            <p class="partner-note brand-spotlight">Brand network.</p>
+            <div class="brand-links"><a href="https://www.amsoil.com/about/" target="_blank" rel="noopener noreferrer" aria-label="AMSOIL — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Small Engines</p>
+            <div class="partner-logo"><img src="assets/logos/briggs-stratton.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Briggs &amp; Stratton</h3>
+            <p class="partner-note brand-spotlight">Brand network in small engines and motorsports.</p>
+            <div class="brand-links"><a href="https://www.briggsandstratton.com/en-us/" target="_blank" rel="noopener noreferrer" aria-label="Briggs &amp; Stratton — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">International · Ireland</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/tillotson.svg" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Tillotson Motorsports</h3>
+            <p class="partner-note brand-spotlight">Davon has done promotional work with Tillotson Motorsports in Ireland.</p>
+            <div class="brand-links"><a href="https://tillotson.ie/" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/tillotson_racing/" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@tillotsonracing" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@tillotsonracing" target="_blank" rel="noopener noreferrer" aria-label="Tillotson Motorsports — TikTok">TikTok <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Powersports</p>
+            <div class="partner-logo"><img src="assets/logos/small-engine-cams.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Small Engine Cams</h3>
+            <p class="partner-note brand-spotlight">Brand network in powersports.</p>
+            <div class="brand-links"><a href="https://www.smallenginecams.com/" target="_blank" rel="noopener noreferrer" aria-label="Small Engine Cams — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Motor Sports</p>
+            <div class="partner-logo partner-logo--custom"><img src="assets/logos/big-daddy-motorsports-custom.svg" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Big Daddy Motor Sports</h3>
+            <p class="partner-note brand-spotlight">Davon has worked with Big Daddy Motor Sports and designed a custom logo for the company.</p>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Mini Bikes</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/gts-hobbies.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">GTS Hobbies</h3>
+            <p class="partner-note brand-spotlight">Davon featured a GTS mini bike purchase on his YouTube channel.</p>
+            <div class="brand-links"><a href="https://gtshobbiesminibikes.com/" target="_blank" rel="noopener noreferrer" aria-label="GTS Hobbies — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Powersports</p>
+            <div class="partner-logo"><img src="assets/logos/arc-racing.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">ARC Racing</h3>
+            <p class="partner-note brand-spotlight">Brand network in powersports.</p>
+            <div class="brand-links"><a href="https://www.arcracing.com/" target="_blank" rel="noopener noreferrer" aria-label="ARC Racing — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Karting</p>
+            <div class="partner-logo"><img src="assets/logos/karteros-kart.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Karteros Kart</h3>
+            <p class="partner-note brand-spotlight">Brand network in karting and motorsports.</p>
+            <div class="brand-links"><a href="https://karteros.ca/" target="_blank" rel="noopener noreferrer" aria-label="Karteros Kart — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Karting Technology</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/alfano.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Alfano</h3>
+            <p class="partner-note brand-spotlight">Brand network in karting technology.</p>
+            <div class="brand-links"><a href="https://www.alfano.com/en/" target="_blank" rel="noopener noreferrer" aria-label="Alfano — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Tools &amp; Equipment</p>
+            <div class="partner-logo partner-logo--wide"><img src="assets/logos/harbor-freight.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">Harbor Freight Tools</h3>
+            <p class="partner-note brand-spotlight">Brand network in tools and equipment.</p>
+            <div class="brand-links"><a href="https://www.harborfreight.com/" target="_blank" rel="noopener noreferrer" aria-label="Harbor Freight Tools — Website">Website <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Creator</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Royal JZ</span></div>
+            <h3 class="partner-name">Royal JZ</h3>
+            <p class="partner-note brand-spotlight">Mini bike builder and creator.</p>
+            <div class="brand-links"><a href="https://www.youtube.com/@RoyalJZ" target="_blank" rel="noopener noreferrer" aria-label="Royal JZ — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/royaljz_/" target="_blank" rel="noopener noreferrer" aria-label="Royal JZ — Instagram">Instagram <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Go-Karts</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Proton Go Karts</span></div>
+            <h3 class="partner-name">Proton Go Karts</h3>
+            <p class="partner-note brand-spotlight">Brand network.</p>
+            <div class="brand-links"><a href="https://www.instagram.com/protongokarts/" target="_blank" rel="noopener noreferrer" aria-label="Proton Go Karts — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@protongokarts" target="_blank" rel="noopener noreferrer" aria-label="Proton Go Karts — YouTube">YouTube <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card brand-upgraded">
+            <p class="partner-tag">Powersports</p>
+            <div class="partner-logo partner-logo--word" aria-hidden="true"><span>Coleman Powersports</span></div>
+            <h3 class="partner-name">Coleman Powersports</h3>
+            <p class="partner-note brand-spotlight">Brand network in powersports.</p>
+            <div class="brand-links"><a href="https://colemanpowersportsusa.com/" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — Website">Website <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/colemanpowersports_usa/" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — Instagram">Instagram <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@ColemanPowersportsUSA" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — YouTube">YouTube <span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@colemanpowersports" target="_blank" rel="noopener noreferrer" aria-label="Coleman Powersports — TikTok">TikTok <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="press" class="section roster surface surface-cinema" aria-labelledby="press-title">
+      <div class="wrap">
+        <div class="roster-head">
+          <p class="eyebrow">Wider Network</p>
           <h2 id="press-title">Published &amp; Featured Media</h2>
         </div>
         <div class="credit-grid brand-grid">
@@ -431,73 +499,10 @@
       </div>
     </section>
 
-    <section class="section roster surface surface-cinema" aria-labelledby="platforms-title">
+    <section id="community" class="section roster surface surface-cinema" aria-labelledby="institutions-title">
       <div class="wrap">
         <div class="roster-head">
-          <p class="eyebrow">Digital Platforms</p>
-          <h2 id="platforms-title">Digital Platforms &amp; Social Audience</h2>
-        </div>
-        <div class="credit-grid credit-grid--four platform-grid brand-grid">
-          <article class="credit-card platform-card brand-upgraded">
-            <p class="partner-tag">YouTube · 26K+ Subs · 9.7M+ Views</p>
-            <div class="partner-logo platform-logo"><img src="assets/logos/youtube.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">YouTube</span></div>
-            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
-            <p class="partner-note brand-spotlight">Davon&#x27;s long-form home for mini bike films, builds, races, and community stories, with 612 uploads.</p>
-            <div class="brand-links"><a href="https://www.youtube.com/@inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="YouTube — Visit Channel">Visit Channel <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card platform-card brand-upgraded">
-            <p class="partner-tag">Instagram · 103K Followers</p>
-            <div class="partner-logo platform-logo"><img src="assets/logos/instagram.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">Instagram</span></div>
-            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
-            <p class="partner-note brand-spotlight">Davon&#x27;s visual home for photography, short videos, and brand features.</p>
-            <div class="brand-links"><a href="https://www.instagram.com/inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="Instagram — Visit Instagram">Visit Instagram <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card platform-card brand-upgraded">
-            <p class="partner-tag">TikTok · 91K Followers · 1.5M+ Likes</p>
-            <div class="partner-logo platform-logo"><img src="assets/logos/tiktok.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">TikTok</span></div>
-            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
-            <p class="partner-note brand-spotlight">Davon&#x27;s short-form channel for rides, builds, and motorsports culture, with 1.5M+ likes.</p>
-            <div class="brand-links"><a href="https://www.tiktok.com/@inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="TikTok — Visit TikTok">Visit TikTok <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="credit-card platform-card brand-upgraded">
-            <p class="partner-tag">Facebook · 40K Followers</p>
-            <div class="partner-logo platform-logo"><img src="assets/logos/facebook.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">Facebook</span></div>
-            <h3 class="partner-name">InTheLifeWithDaeDae</h3>
-            <p class="partner-note brand-spotlight">Davon&#x27;s community page for sharing videos and connecting with followers.</p>
-            <div class="brand-links"><a href="https://www.facebook.com/inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="Facebook — Visit Facebook">Visit Facebook <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section roster surface surface-cinema" aria-labelledby="music-title">
-      <div class="wrap">
-        <div class="roster-head">
-          <p class="eyebrow">03 · Music Labels</p>
-          <h2 id="music-title">Music Labels</h2>
-        </div>
-        <div class="credit-grid credit-grid--music brand-grid">
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Music Label</p>
-            <div class="partner-logo partner-logo--wide"><img src="assets/logos/7firm.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">7Firm</h3>
-            <p class="partner-note brand-spotlight">Music label in Davon&#x27;s network. Davon has worked with 7Firm as part of his music industry experience.</p>
-          </article>
-          <article class="credit-card brand-upgraded">
-            <p class="partner-tag">Music Label</p>
-            <div class="partner-logo"><img src="assets/logos/lead-music-group.png" alt="" loading="lazy" decoding="async"></div>
-            <h3 class="partner-name">Lead Music Group</h3>
-            <p class="partner-note brand-spotlight">Independent record company connecting independent artists with wider opportunities. Davon has worked with Lead Music Group as part of his music industry experience.</p>
-            <div class="brand-links"><a href="https://www.leadmusicgroup.com/" target="_blank" rel="noopener noreferrer" aria-label="Lead Music Group — Website">Website <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section roster surface surface-cinema" aria-labelledby="institutions-title">
-      <div class="wrap">
-        <div class="roster-head">
-          <p class="eyebrow">04 · Sports, Community Relations &amp; Institutions</p>
+          <p class="eyebrow">Wider Network</p>
           <h2 id="institutions-title">Sports, Community Relations &amp; Institutions</h2>
         </div>
         <div class="credit-grid credit-grid--four brand-grid">
@@ -505,71 +510,71 @@
             <p class="partner-tag">Professional Basketball</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/la-clippers.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Los Angeles Clippers</h3>
-            <p class="partner-note brand-spotlight">Los Angeles professional basketball team. The Clippers are part of Davon&#x27;s sports and community work in Los Angeles.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's sports and community work in Los Angeles.</p>
             <div class="brand-links"><a href="https://www.nba.com/clippers/" target="_blank" rel="noopener noreferrer" aria-label="Los Angeles Clippers — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Sports &amp; Live Entertainment</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/aeg.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">AEG</h3>
-            <p class="partner-note brand-spotlight">Anschutz Entertainment Group, a global sports and live entertainment company. AEG is part of Davon&#x27;s sports and live entertainment experience.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's sports and live entertainment experience.</p>
             <div class="brand-links"><a href="https://aegworldwide.com/" target="_blank" rel="noopener noreferrer" aria-label="AEG — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Beverage</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/smartwater.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">smartwater</h3>
-            <p class="partner-note brand-spotlight">Premium bottled water brand. smartwater is among the consumer brands included in Davon&#x27;s brand experience.</p>
+            <p class="partner-note brand-spotlight">Consumer brand included in Davon's brand experience.</p>
             <div class="brand-links"><a href="https://www.coca-cola.com/us/en/brands/smartwater" target="_blank" rel="noopener noreferrer" aria-label="smartwater — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Public Utility</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/ladwp.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">LADWP</h3>
-            <p class="partner-note brand-spotlight">Los Angeles Department of Water and Power. Davon served as a youth conservation ambassador with LADWP and Brotherhood Crusade.</p>
+            <p class="partner-note brand-spotlight">Davon served as a youth conservation ambassador with LADWP and Brotherhood Crusade.</p>
             <div class="brand-links"><a href="https://www.ladwp.com/" target="_blank" rel="noopener noreferrer" aria-label="LADWP — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Foundation · Mentorship</p>
             <div class="partner-logo"><img src="assets/logos/steve-marjorie-harvey-foundation.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Steve &amp; Marjorie Harvey Foundation</h3>
-            <p class="partner-note brand-spotlight">Foundation providing youth outreach, educational enrichment, and mentorship. It is part of Davon&#x27;s community and mentorship experience.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's community and mentorship experience.</p>
             <div class="brand-links"><a href="https://theharveyfoundation.org/" target="_blank" rel="noopener noreferrer" aria-label="Steve &amp; Marjorie Harvey Foundation — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Community Relations</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/brotherhood-crusade.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Brotherhood Crusade</h3>
-            <p class="partner-note brand-spotlight">South Los Angeles community organization focused on youth and leadership. Davon served as a youth conservation ambassador with Brotherhood Crusade and LADWP.</p>
+            <p class="partner-note brand-spotlight">Davon served as a youth conservation ambassador with Brotherhood Crusade and LADWP.</p>
             <div class="brand-links"><a href="https://www.brotherhoodcrusade.org/" target="_blank" rel="noopener noreferrer" aria-label="Brotherhood Crusade — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Community Relations · Mentorship</p>
             <div class="partner-logo"><img src="assets/logos/chris-paul-family-foundation.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Chris Paul Foundation</h3>
-            <p class="partner-note brand-spotlight">Foundation supporting individuals and families through education and community initiatives. It is part of Davon&#x27;s community relations and mentorship experience.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's community relations and mentorship experience.</p>
             <div class="brand-links"><a href="https://www.chrispaulfamilyfoundation.org/" target="_blank" rel="noopener noreferrer" aria-label="Chris Paul Foundation — Website">Website <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Community Relations · Mentorship</p>
             <div class="partner-logo partner-logo--wide"><img src="assets/logos/tobias-harris-mentorship.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Tobias Harris Mentorship</h3>
-            <p class="partner-note brand-spotlight">Mentorship initiative associated with basketball player Tobias Harris. It is part of Davon&#x27;s community relations and mentorship experience.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's community relations and mentorship experience.</p>
           </article>
           <article class="credit-card brand-upgraded">
             <p class="partner-tag">Community Relations · Mentorship</p>
             <div class="partner-logo"><img src="assets/logos/concerned-black-men.png" alt="" loading="lazy" decoding="async"></div>
             <h3 class="partner-name">Concerned Black Men</h3>
-            <p class="partner-note brand-spotlight">Community organization supporting mentorship and community development. It is part of Davon&#x27;s community relations and mentorship experience.</p>
+            <p class="partner-note brand-spotlight">Part of Davon's community relations and mentorship experience.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section roster roster--gear surface surface-cinema" aria-labelledby="gear-title">
+    <section id="gear" class="section roster roster--gear surface surface-cinema" aria-labelledby="gear-title">
       <div class="wrap">
         <div class="roster-head">
-          <p class="eyebrow">05 · Production Equipment &amp; Systems Experience</p>
+          <p class="eyebrow">Wider Network</p>
           <h2 id="gear-title">Camera &amp; Production Systems</h2>
           <p class="roster-sub">Camera, aerial, and wireless production systems I operate on set. Equipment experience, not brand clients or endorsements.</p>
         </div>
@@ -620,6 +625,76 @@
       </div>
     </section>
 
+    <section id="platforms" class="section roster surface surface-cinema" aria-labelledby="platforms-title">
+      <div class="wrap">
+        <div class="roster-head">
+          <p class="eyebrow">Own Brand &amp; Platforms</p>
+          <h2 id="platforms-title">Digital Platforms &amp; Social Audience</h2>
+          <p class="roster-sub">260K+ combined followers &amp; subscribers across Instagram, TikTok, Facebook, and YouTube · as of December 2026</p>
+        </div>
+        <div class="credit-grid credit-grid--four platform-grid brand-grid">
+          <article class="credit-card platform-card brand-upgraded">
+            <p class="partner-tag">YouTube · 26K+ subscribers · 9.7M+ lifetime YouTube views</p>
+            <div class="partner-logo platform-logo"><img src="assets/logos/youtube.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">YouTube</span></div>
+            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
+            <p class="partner-note brand-spotlight">Davon&#x27;s long-form home for mini bike films, builds, races, and community stories, with 612 uploads.</p>
+            <div class="brand-links"><a href="https://www.youtube.com/@inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="YouTube — Visit Channel">Visit Channel <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card platform-card brand-upgraded">
+            <p class="partner-tag">Instagram · 103K followers</p>
+            <div class="partner-logo platform-logo"><img src="assets/logos/instagram.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">Instagram</span></div>
+            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
+            <p class="partner-note brand-spotlight">Davon&#x27;s visual home for photography, short videos, and brand features.</p>
+            <div class="brand-links"><a href="https://www.instagram.com/inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="Instagram — Visit Instagram">Visit Instagram <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card platform-card brand-upgraded">
+            <p class="partner-tag">TikTok · 91K followers · 1.5M+ likes</p>
+            <div class="partner-logo platform-logo"><img src="assets/logos/tiktok.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">TikTok</span></div>
+            <h3 class="partner-name">@InTheLifeWithDaeDae</h3>
+            <p class="partner-note brand-spotlight">Davon&#x27;s short-form channel for rides, builds, and motorsports culture, with 1.5M+ likes.</p>
+            <div class="brand-links"><a href="https://www.tiktok.com/@inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="TikTok — Visit TikTok">Visit TikTok <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="credit-card platform-card brand-upgraded">
+            <p class="partner-tag">Facebook · 40K followers</p>
+            <div class="partner-logo platform-logo"><img src="assets/logos/facebook.svg" alt="" loading="lazy" decoding="async"><span class="platform-word">Facebook</span></div>
+            <h3 class="partner-name">InTheLifeWithDaeDae</h3>
+            <p class="partner-note brand-spotlight">Davon&#x27;s community page for sharing videos and connecting with followers.</p>
+            <div class="brand-links"><a href="https://www.facebook.com/inthelifewithdaedae" target="_blank" rel="noopener noreferrer" aria-label="Facebook — Visit Facebook">Visit Facebook <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <a class="credit-card partner-card--link v15-own-brand" href="https://www.inthelifewithdaedae.net" target="_blank" rel="noopener noreferrer">
+            <p class="partner-tag">Creator Brand</p>
+            <div class="partner-logo"><img src="assets/logos/inthelifewithdaedae.png" alt="" loading="lazy" decoding="async"></div>
+            <h3 class="partner-name">InTheLifeWithDaeDae<svg class="ext-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3L6.5 9.5M11 9v4H3V5h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
+            <p class="partner-note">Motorsports journey, content &amp; merch</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sbc-section sbc-alt creator-section" id="creator-relationships" aria-labelledby="creator-relationships-title">
+      <div class="wrap">
+        <div class="cf-callout">
+          <div class="sbc-head">
+            <p class="sbc-kicker">Creators &amp; Friends · By Content Type</p>
+            <h2 id="creator-relationships-title">Creators &amp; Friends</h2>
+            <p class="sbc-copy">Creators, builders, racers, and filmmakers have their own page, organized by the content types he shoots and rides in, with link-up photo spotlights.</p>
+            <div class="cf-callout-actions">
+              <a class="btn btn-gold" href="creators.html">Explore Creators &amp; Friends <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="creators.html#karteros-linkup">See the Karteros Link-Up</a>
+            </div>
+          </div>
+          <ul class="cf-callout-lanes" aria-label="Creator content types">
+            <li><a href="creators.html#lane-powersports">Powersports &amp; Mini Bikes <span>9 <span aria-hidden="true">→</span></span></a></li>
+            <li><a href="creators.html#lane-offroad">Off-Road Powersports <span>2 <span aria-hidden="true">→</span></span></a></li>
+            <li><a href="creators.html#lane-automotive">Automotive &amp; Car Culture <span>4 <span aria-hidden="true">→</span></span></a></li>
+            <li><a href="creators.html#lane-karting">Karting &amp; Action <span>2 <span aria-hidden="true">→</span></span></a></li>
+            <li><a href="creators.html#lane-film">Film &amp; Documentary <span>2 <span aria-hidden="true">→</span></span></a></li>
+            <li><a href="creators.html#lane-community">Community Events <span>1 <span aria-hidden="true">→</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section surface surface-contact" aria-labelledby="brands-cta-title">
       <div class="wrap cta-strip">
         <div>
@@ -643,7 +718,6 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>Davon Hunt · Atlanta, Georgia</p>
       <nav class="footer-links" aria-label="Profiles and sites">
         <a class="footer-sbc" href="small-block-city.html">Small Block City</a>
         <a class="footer-aero" href="aerospace.html">Aerospace</a>
@@ -668,6 +742,6 @@
   </nav>
   <div class="copy-toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261228v15"></script>
 </body>
 </html>

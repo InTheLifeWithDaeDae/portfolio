@@ -25,8 +25,8 @@
     });
     if (status) {
       status.textContent = filter === "all"
-        ? "Showing all " + shown + " creator relationships across " + laneCount + " content types."
-        : "Showing " + shown + " creator " + (shown === 1 ? "relationship" : "relationships") + " in " + labels[filter] + ".";
+        ? "Showing all " + shown + " creators across " + laneCount + " content types."
+        : "Showing " + shown + " creator" + (shown === 1 ? "" : "s") + " in " + labels[filter] + ".";
     }
     if (updateHash && window.history && history.replaceState) {
       history.replaceState(null, "", filter === "all" ? location.pathname + location.search : "#lane-" + filter);

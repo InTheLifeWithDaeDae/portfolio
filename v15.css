@@ -1,0 +1,224 @@
+/* Portfolio v15 refinements */
+html body .v13-nav #site-nav.nav-links { display: flex; }
+html body .v13-nav #site-nav .nav-primary {
+  display: flex; align-items: center; gap: clamp(14px, 1.6vw, 26px);
+  list-style: none; margin: 0; padding: 0;
+}
+html body .v13-nav #site-nav .nav-primary > li { position: relative; margin: 0; padding: 0; }
+html body .v13-nav #site-nav .nav-dd-toggle,
+html body .v13-nav #site-nav a {
+  font-family: inherit; font-size: .8rem; font-weight: 500;
+  letter-spacing: .07em; text-transform: uppercase; color: #D5D8DE;
+}
+html body .v13-nav #site-nav .nav-dd-toggle {
+  display: inline-flex; align-items: center; justify-content: space-between; gap: 7px;
+  background: none; border: 0; border-bottom: 1px solid transparent;
+  padding: 8px 0; cursor: pointer; white-space: nowrap; line-height: inherit;
+}
+html body .v13-nav .brand { /* keep the existing brand type */ }
+html body .v13-nav #site-nav .nav-dd { min-width: 0; }
+.nav-caret {
+  display: inline-block; width: 6px; height: 6px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform 160ms ease;
+}
+.nav-dd-toggle[aria-expanded="true"] .nav-caret { transform: translateY(1px) rotate(225deg); }
+html body .v13-nav #site-nav .nav-dd-toggle:hover,
+html body .v13-nav #site-nav .nav-dd-toggle[aria-expanded="true"],
+html body .v13-nav #site-nav .nav-dd-toggle.is-active {
+  color: var(--gold, #C8A96A); border-bottom-color: var(--gold, #C8A96A);
+}
+html body .v13-nav #site-nav :focus-visible {
+  outline: 2px solid var(--gold, #C8A96A); outline-offset: 4px; border-radius: 2px;
+}
+.v13-nav .nav-toggle:focus-visible { outline: 2px solid var(--gold, #C8A96A); outline-offset: 3px; }
+html body .v13-nav #site-nav .nav-submenu {
+  list-style: none; margin: 0; padding: 8px;
+  position: absolute; top: calc(100% + 14px); left: 0;
+  min-width: 280px; width: max-content; max-width: calc(100vw - 32px);
+  background: #10141C; border: 1px solid rgba(200,169,106,.32);
+  border-radius: 12px; box-shadow: 0 18px 40px rgba(0,0,0,.48); z-index: 100;
+}
+html body .v13-nav #site-nav .nav-dd--about .nav-submenu { left: auto; right: 0; min-width: 220px; }
+html body .v13-nav #site-nav .nav-dd--partnerships .nav-submenu { left: auto; right: -40px; }
+html body .v13-nav #site-nav .nav-submenu::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px;
+}
+html body .v13-nav #site-nav .nav-submenu[hidden] { display: none; }
+html body .v13-nav #site-nav .nav-submenu li { margin: 0; padding: 0; }
+html body .v13-nav #site-nav .nav-submenu a {
+  display: block; padding: 11px 14px; border: 0; border-radius: 7px;
+  text-transform: none; letter-spacing: .01em; font-size: .94rem;
+  line-height: 1.35; white-space: normal;
+}
+html body .v13-nav #site-nav .nav-submenu a:hover,
+html body .v13-nav #site-nav .nav-submenu a:focus-visible {
+  background: rgba(200,169,106,.12); color: #F4F5F7; outline-offset: -2px;
+}
+html body .v13-nav #site-nav .nav-submenu a[aria-current] { color: var(--gold,#C8A96A); }
+
+@media (min-width: 1121px) {
+  body .v13-nav .nav-toggle { display: none; }
+  html body .v13-nav #site-nav.nav-links {
+    display: flex; position: static; flex-direction: row; align-items: center;
+    padding: 0; background: transparent; border: 0;
+  }
+}
+@media (max-width: 1120px) {
+  body .v13-nav .nav-toggle { display: block; flex-shrink: 0; }
+  html body .v13-nav #site-nav.nav-links {
+    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    flex-direction: column; align-items: stretch; gap: 0;
+    padding: 8px 20px 16px; background: #0A0C10;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+    max-height: calc(100vh - 72px); max-height: calc(100dvh - 72px);
+    overflow-y: auto; overscroll-behavior: contain;
+  }
+  html body .v13-nav #site-nav.nav-links.open { display: flex; }
+  html body .v13-nav #site-nav .nav-primary { flex-direction: column; align-items: stretch; gap: 0; width: 100%; }
+  html body .v13-nav #site-nav .nav-primary > li { border-bottom: 1px solid rgba(255,255,255,.09); }
+  html body .v13-nav #site-nav .nav-primary > li:last-child { border-bottom: 0; }
+  html body .v13-nav #site-nav .nav-dd-toggle,
+  html body .v13-nav #site-nav a.nav-top-link {
+    display: flex; align-items: center; width: 100%; min-height: 50px;
+    padding: 12px 2px; border-bottom: 0; box-sizing: border-box;
+    font-size: .88rem; text-align: left;
+  }
+  html body .v13-nav #site-nav .nav-dd-toggle.is-active { border-bottom: 0; }
+  html body .v13-nav #site-nav .nav-submenu,
+  html body .v13-nav #site-nav .nav-dd--about .nav-submenu,
+  html body .v13-nav #site-nav .nav-dd--partnerships .nav-submenu {
+    position: static; width: 100%; min-width: 0; max-width: none;
+    padding: 0 0 10px 12px; border: 0; background: transparent; box-shadow: none; border-radius: 0;
+  }
+  html body .v13-nav #site-nav .nav-submenu::before { display: none; }
+  html body .v13-nav #site-nav .nav-submenu a { padding: 12px 14px; min-height: 44px; box-sizing: border-box; font-size: 1rem; }
+}
+
+/* Roles and compact references */
+.v15-role { color: var(--gold,#C8A96A); }
+.v15-role-context { margin: 6px 0 0; color: #B8BEC8; font-size: .88rem; line-height: 1.5; }
+.v15-credit { color: var(--gold,#C8A96A); font-weight: 600; margin: 0 0 16px; line-height: 1.6; }
+.v15-asof { margin-top: 6px; }
+body .v15-compact { padding-top: 56px; padding-bottom: 56px; }
+.v15-inline-ref {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px 40px;
+  padding: 28px 32px; border: 1px solid rgba(200,169,106,.28); border-radius: 14px;
+  background: rgba(18,22,31,.72);
+}
+.v15-inline-ref h2 { font-family: var(--display); font-size: clamp(1.35rem,2.5vw,1.9rem); line-height: 1.2; margin: 8px 0 10px; color: #F4F5F7; }
+.v15-inline-ref p:last-child { margin: 0; color: #C3C8D0; line-height: 1.6; }
+.v15-inline-ref > .text-link { flex-shrink: 0; }
+#vehicle-sourcing .vehicle-network-callout { margin-top: 0; }
+#vehicle-sourcing .v15-vehicle-title { font-family: var(--display); font-size: clamp(1.35rem,2.5vw,1.9rem); line-height: 1.2; }
+body .v15-three { grid-template-columns: repeat(3,minmax(0,1fr)); }
+#automotive-photography .bts-feature { margin-top: 36px; }
+.v15-roster, #press, #community, #gear, #platforms { scroll-margin-top: 80px; }
+
+/* Official Surron artwork is square; give it enough room to remain legible. */
+html body .v13-logo-strip img.logo-surron { height: 48px; width: 48px; max-width: 48px; object-fit: contain; filter: grayscale(1) brightness(2.4) contrast(1.05); opacity: 0.92; }
+.partner-logo--surron img, body .brand-upgraded .partner-logo--surron img { width: 84px; height: 84px; max-height: 84px; object-fit: contain; }
+
+@media (max-width: 960px) {
+  body .v15-three { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 720px) {
+  body .v15-compact { padding-top: 40px; padding-bottom: 40px; }
+  .v15-inline-ref { flex-direction: column; align-items: flex-start; padding: 22px 20px; gap: 18px; }
+}
+@media (max-width: 580px) {
+  body .v15-three { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .nav-caret { transition: none; } }
+
+html body .v13-nav #site-nav .nav-dd-toggle, .v13-nav .nav-toggle { -webkit-tap-highlight-color: transparent; }
+
+/* === R2 updates: consistent circular full-color creator avatars & centered footer === */
+.creators-page .creator-card .sbc-partner-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.creators-page .creator-card .sbc-logo {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #11151d;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.creators-page .creator-card .sbc-logo img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  filter: none;
+}
+.creators-page .creator-card .sbc-logo--contain img {
+  object-fit: contain;
+  padding: 7px;
+  background: #11151d;
+}
+.footer-inner {
+  justify-content: center;
+}
+.footer-links {
+  justify-content: center;
+}
+.footer-legal {
+  text-align: center;
+}
+
+.creator-spotlight figcaption span a {
+  display: inline;
+  color: var(--accent, #D4B270);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#contact a[href^="mailto:"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 4px;
+}
+
+/* v15 · Off-Road Powersports */
+.offroad-head { max-width: 760px; }
+.offroad-credit { margin: 14px 0 0; color: var(--gold, #C8A96A); font-weight: 600; font-size: .9rem; letter-spacing: .04em; }
+.offroad-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 44px; }
+.offroad-grid figure { margin: 0; }
+.offroad-grid a { display: block; overflow: hidden; border-radius: 12px; border: 1px solid rgba(200, 169, 106, .28); background: #0d0d0d; transition: border-color .2s ease; }
+.offroad-grid a:hover, .offroad-grid a:focus-visible { border-color: var(--gold, #C8A96A); }
+.offroad-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1067 / 1600; object-fit: cover; }
+.offroad-clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; max-width: 760px; margin: 56px auto 0; }
+.offroad-clips figure { margin: 0; }
+.offroad-clips video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 12px; border: 1px solid rgba(200, 169, 106, .28); background: #000; }
+.offroad-clips figcaption { margin-top: 12px; color: #9CA3AF; font-size: .85rem; line-height: 1.5; text-align: center; }
+.offroad-credit--foot { margin-top: 28px; text-align: center; }
+@media (max-width: 860px) {
+  .offroad-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+  .offroad-clips { gap: 16px; margin-top: 40px; }
+}
+@media (max-width: 420px) {
+  .offroad-grid { gap: 12px; }
+  .offroad-clips { gap: 12px; }
+  .offroad-clips figcaption { font-size: .78rem; }
+}
+
+/* v15 · Automotive photography by Davon Hunt */
+.auto-own-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
+.auto-own-grid figure { margin: 0; }
+.auto-own-grid a { display: block; overflow: hidden; border-radius: 12px; border: 1px solid rgba(200, 169, 106, .28); background: #0d0d0d; }
+.auto-own-grid a:hover, .auto-own-grid a:focus-visible { border-color: var(--gold, #C8A96A); }
+.auto-own-grid img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.auto-own-grid figcaption { margin-top: 12px; color: #9CA3AF; font-size: .85rem; line-height: 1.5; }
+@media (max-width: 860px) { .auto-own-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; } }
+@media (max-width: 420px) { .auto-own-grid { gap: 12px; } .auto-own-grid figcaption { font-size: .78rem; } }
