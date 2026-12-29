@@ -277,7 +277,7 @@
 
 /* v12.2 · vCard download fallback (staging host does not serve .vcf files) */
 (() => {
-  const VCF = 'BEGIN:VCARD\r\nVERSION:3.0\r\nN:Hunt;Davon;;;\r\nFN:Davon Hunt\r\nORG:DaeDae Innovations\r\nTITLE:Automotive, Powersports & Motorsports Filmmaker\r\nEMAIL;TYPE=INTERNET:davonhuntinfo@gmail.com\r\nURL:https://cal.com/davonhunt/zoom-discovery-call\r\nNOTE:Bi-Coastal Production Gateway (Atlanta, GA & Los Angeles, CA) | IMDb: https://www.imdb.com/name/nm13055824/ | Hub: https://www.inthelifewithdaedae.net\r\nEND:VCARD\r\n';
+  const VCF = 'BEGIN:VCARD\r\nVERSION:3.0\r\nN:Hunt;Davon;;;\r\nFN:Davon Hunt\r\nORG:DaeDae Innovations\r\nTITLE:Automotive, Powersports & Motorsports Filmmaker\r\nEMAIL;TYPE=INTERNET:davonhuntinfo@gmail.com\r\nNOTE:Bi-Coastal Production Gateway (Atlanta, GA & Los Angeles, CA) | IMDb: https://www.imdb.com/name/nm13055824/ | Hub: https://www.inthelifewithdaedae.net\r\nEND:VCARD\r\n';
   document.querySelectorAll('a[href="davon-hunt.vcf"]').forEach((a) => {
     a.addEventListener('click', (event) => {
       event.preventDefault();

@@ -151,7 +151,7 @@ body.v14 .v13-proof-brands, body.v14 .v13-proof-reach { min-width: 0; }
   body.v14 .v13-logo-strip { flex-wrap: nowrap; }
 }
 
-/* Mobile first screen: one swipeable logo row + compact hero so 260K+ clears the sticky bar */
+/* Mobile first screen: one swipeable logo row + compact hero so audience reach clears the sticky bar */
 @media (max-width: 720px) {
   body.v14 .hero-media { height: 136px; }
   body.v14 .hero-copy { padding: 4px 0 8px; }
@@ -163,7 +163,7 @@ body.v14 .v13-proof-brands, body.v14 .v13-proof-reach { min-width: 0; }
   body.v14 .v13-proof-reach { padding-top: 8px; }
 }
 
-/* Mobile: keep both logo rows fully visible (no clipped marks); tighten hero copy so 260K+ clears the sticky bar */
+/* Mobile: keep both logo rows fully visible (no clipped marks); tighten hero copy so audience reach clears the sticky bar */
 @media (max-width: 720px) {
   body.v14 .v13-logo-strip { flex-wrap: wrap; overflow-x: visible; }
   body.v14 .hero-media { height: 124px; }

@@ -314,7 +314,7 @@ body:not(.v13) .v13-nav .nav-links a:hover, body:not(.v13) .v13-nav .nav-links a
   .v13-logo-strip img.logo-vo { height: 46px; }
 }
 
-/* Mobile hero: tighten vertical rhythm so the proof strip and 260K+ reach rise toward the first screen */
+/* Mobile hero: tighten vertical rhythm so the proof strip and audience reach block rise toward the first screen */
 @media (max-width: 720px) {
   body.v13 .hero-media { height: 184px; }
   body.v13 .hero-copy { padding: 8px 0 12px; }
@@ -352,7 +352,7 @@ body:not(.v13) .v13-nav .nav-links a:hover, body:not(.v13) .v13-nav .nav-links a
   .v13-reach-copy { line-height: 1.35; }
 }
 
-/* Mobile: slightly smaller photo band and copy rhythm so the 260K+ reach clears the sticky bar */
+/* Mobile: slightly smaller photo band and copy rhythm so the audience reach block clears the sticky bar */
 @media (max-width: 720px) {
   body.v13 .hero-media { height: 150px; }
   body.v13 .hero-copy { padding: 6px 0 10px; }
@@ -370,7 +370,7 @@ body:not(.v13) .v13-nav .nav-links a:hover, body:not(.v13) .v13-nav .nav-links a
   body.v13 .hero-media { height: 150px; }
 }
 
-/* Desktop proof strip: keep the wider SURRON mark, larger Virgin Orbit and "All 63 Brands" pill clear of the 260K+ reach block */
+/* Desktop proof strip: keep the wider SURRON mark, larger Virgin Orbit and "All 63 Brands" pill clear of the audience reach block */
 @media (min-width: 1180px) {
   .v13-logo-strip { gap: 8px 12px; }
   .v13-logo-strip img { max-width: 108px; }

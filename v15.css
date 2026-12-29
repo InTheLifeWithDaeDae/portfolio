@@ -234,3 +234,15 @@ html body .v13-nav #site-nav .nav-dd-toggle, .v13-nav .nav-toggle { -webkit-tap-
     bottom: auto !important;
   }
 }
+
+/* Email-only mobile contact bar */
+@media (max-width: 768px) {
+  body .mobile-action-bar:has(> :only-child) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Brand credits use the full width after removing audience figures */
+body.v14 .v13-proof-inner:not(:has(.v13-proof-reach)),
+.v13-proof-inner:not(:has(.v13-proof-reach)) {
+  grid-template-columns: minmax(0, 1fr);
+}
