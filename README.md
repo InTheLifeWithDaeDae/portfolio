@@ -1,2 +1,1 @@
-# portfolio
-Davon Hunt (DaeDae) portfolio
+Davon Hunt portfolio — static site served via GitHub Pages.

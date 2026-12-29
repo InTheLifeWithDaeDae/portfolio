@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="AMSOIL">
+  <title>AMSOIL</title>
+  <defs>
+    <linearGradient id="amsoilRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F04A3C"/>
+      <stop offset="1" stop-color="#D8231C"/>
+    </linearGradient>
+    <linearGradient id="amsoilBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F6FC4"/>
+      <stop offset="1" stop-color="#0A4F9E"/>
+    </linearGradient>
+  </defs>
+  <g transform="skewX(-12) translate(14 0)" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-style="italic" font-size="78" letter-spacing="-2">
+    <text x="8" y="82" fill="url(#amsoilRed)" stroke="#F4F5F7" stroke-width="5" stroke-linejoin="round" paint-order="stroke">AMS</text>
+    <text x="176" y="82" fill="url(#amsoilBlue)" stroke="#F4F5F7" stroke-width="5" stroke-linejoin="round" paint-order="stroke">OIL</text>
+  </g>
+  <text x="214" y="110" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="17" fill="#D5D8DE">The First in Synthetics</text>
+</svg>
